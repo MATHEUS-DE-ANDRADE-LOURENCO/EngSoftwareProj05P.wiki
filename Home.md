@@ -9,11 +9,11 @@
 
 ## Sumário
 
-1. **Objetivo**  
+> 1. **Objetivo**  
    1.1 **Necessidade do Negócio**  
    1.2 **Visão Atual do Negócio**  
 
-2. **Contexto do Negócio e Processos**  
+> 2. **Contexto do Negócio e Processos**  
    2.1 **Modelo de Negócio Proposto**  
    2.2 **Diagrama de Classes de Domínio**
 
