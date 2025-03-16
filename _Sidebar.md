@@ -7,5 +7,5 @@
 
 **[2. Contexto de Negócio e Processos.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/2.-Contexto-do-Neg%C3%B3cio-e-Processos)**
 
- - 2.1 Modelo de Negócio Proposto  (To Be). 
+ - [2.1 Modelo de Negócio Proposto  (To Be).](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/2.-Contexto-do-Neg%C3%B3cio-e-Processos#21-modelo-de-neg%C3%B3cio-proposto-to-be)
  - 2.2 Diagrama de Classes de Domínio. 
