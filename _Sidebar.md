@@ -2,7 +2,7 @@
 
 **[1. Objetivo.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/1.-Objetivo)**
 
- - 1.1 Necessidade de Negócio.
+ - [1.1 Necessidade de Negócio.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/1.-Objetivo#11-necessidade-de-neg%C3%B3cio)
  - 1.2 Visão atual do Negócio (As Is). 
 
 **2. Contexto de Negócio e Processos.**
