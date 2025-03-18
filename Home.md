@@ -1,9 +1,9 @@
 ## O Grupo
 
 - **Alexandre Luppi Severo Silva** - 10419724  
-- **Marcelo Luis Simone Lucas** - _(colocar RA)_  
+- **Marcelo Luis Simone Lucas** - 10332213
 - **Matheus de Andrade Lourenço** - 10419691  
-- **Tiago Teraoka e Sa** - _(colocar RA)_  
+- **Tiago Teraoka e Sa** - 10418485  
 
 ## Sumário
 
