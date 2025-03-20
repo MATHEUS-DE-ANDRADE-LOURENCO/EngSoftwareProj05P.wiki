@@ -7,7 +7,7 @@
 
 ## Sumário
 
-1. **[Objetivo](https://github.com/seu-repositorio/objetivo)**  
+1. **[Objetivo](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/1.-Objetivo)**  
    1.1 **Necessidade do Negócio**  
    1.2 **Visão Atual do Negócio**  
 
