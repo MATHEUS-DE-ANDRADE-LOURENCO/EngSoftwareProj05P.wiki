@@ -11,7 +11,7 @@
    1.1 **Necessidade do Negócio**  
    1.2 **Visão Atual do Negócio**  
 
-2. **[Contexto do Negócio e Processos](https://github.com/seu-repositorio/contexto-negocio)**  
+2. **[Contexto do Negócio e Processos](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/2.-Contexto-do-Neg%C3%B3cio-e-Processos)**  
    2.1 **Modelo de Negócio Proposto**  
    2.2 **Diagrama de Classes de Domínio**
 
