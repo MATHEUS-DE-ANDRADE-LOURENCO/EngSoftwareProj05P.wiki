@@ -15,4 +15,12 @@
    2.1 **Modelo de Negócio Proposto**  
    2.2 **Diagrama de Classes de Domínio**
 
+3. **[Casos de Uso e Requisitos]()**  
+   3.1 **Diagrama de Casos de Uso**  
+   3.2 **Especificação do Cenário de Caso de Uso**
+   3.3 **Diagrama de Estados**
+   3.4 **Protótipo**
+   3.5 **Requisitos Funcionais**
+   3.6 **Requisitos Não Funcionais**
+
 
