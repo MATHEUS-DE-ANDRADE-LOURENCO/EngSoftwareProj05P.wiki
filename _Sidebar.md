@@ -10,7 +10,7 @@
  - [2.1 Modelo de Negócio Proposto  (To Be).](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/2.-Contexto-do-Neg%C3%B3cio-e-Processos#21-modelo-de-neg%C3%B3cio-proposto-to-be)
  - [2.2 Diagrama de Classes de Domínio.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/2.-Contexto-do-Neg%C3%B3cio-e-Processos#22-diagrama-de-classes-de-dom%C3%ADnio) 
 
-**[3. Casos de Uso e Requisitos.]()**
+**[3. Casos de Uso e Requisitos.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)**
 
  - [3.1 Diagrama de Casos de Uso.]()
  - [3.2 Especificações do Cenário de Caso de Uso.]() 
