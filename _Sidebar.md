@@ -13,8 +13,12 @@
 **[3. Casos de Uso e Requisitos.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)**
 
  - [3.1 Diagrama de Casos de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
- - 3.2 Especificações do Cenário de Caso de Uso.
- - [3.2.n Especificação de Caso de Uso: Cancelar agendamento.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2.n-Especificação-de-Caso-de-Uso:-Cancelar-Agendamento)
+ - [3.2 Especificações do Cenário de Caso de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
+   - [Contratar Serviço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
+   - [Avaliar Serviço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
+   - [Cancelar agendamento.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2.n-Especificação-de-Caso-de-Uso:-Cancelar-Agendamento)
+   - [Adquirir Assinatura de divulgação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
+   - [Atualizar prontuário de paciente](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.3 Diagrama de Estados.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.4 Protótipo.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.5 Requisitos Funcionais.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos) 
