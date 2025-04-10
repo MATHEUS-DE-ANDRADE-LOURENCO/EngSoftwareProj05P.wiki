@@ -14,7 +14,7 @@
 
  - [3.1 Diagrama de Casos de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - 3.2 Especificações do Cenário de Caso de Uso.
- - [3.2 Especificação de Caso de Uso: Cancelar agendamento.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2-Especifica%C3%A7%C3%A3o-de-Caso-de-Uso:-(Alexandre--mudar-pra-nome-da-especifica%C3%A7%C3%A3o))
+ - [3.2.n Especificação de Caso de Uso: Cancelar agendamento.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2.n-Especificação-de-Caso-de-Uso:-Cancelar-Agendamento)
  - [3.3 Diagrama de Estados.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.4 Protótipo.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.5 Requisitos Funcionais.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos) 
