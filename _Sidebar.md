@@ -13,7 +13,7 @@
 **[3. Casos de Uso e Requisitos.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)**
 
  - [3.1 Diagrama de Casos de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
- - [3.2 Especificações de Caso de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
+ - [3.2 Especificações de Caso de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos#32-especifica%C3%A7%C3%B5es-de-caso-de-uso)
    - [3.2.1 Regras de Negócio]()
    - [3.2.2 Especificações]()
      - [3.2.2.1 Contratar Serviço]()
