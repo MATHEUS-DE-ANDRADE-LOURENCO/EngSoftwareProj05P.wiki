@@ -15,7 +15,7 @@
  - [3.1 Diagrama de Casos de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
  - [3.2 Especificações do Cenário de Caso de Uso.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
    - [Contratar Serviço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos#321-caso-de-uso-n%C2%BA-001-contratar-servi%C3%A7o-veterin%C3%A1rio)
-   - [Avaliar Serviço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos#321-caso-de-uso-n%C2%BA-001-contratar-servi%C3%A7o-veterin%C3%A1rio)
+   - [Avaliar Serviço](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos#322-avaliar-servi%C3%A7o)
    - [Cancelar agendamento.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2.n-Especificação-de-Caso-de-Uso:-Cancelar-Agendamento)
    - [Adquirir Assinatura de divulgação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/Assinatura-de-Divulgação)
    - [Atualizar prontuário de paciente](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
