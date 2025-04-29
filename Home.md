@@ -21,9 +21,9 @@
    3.3 **Diagrama de Estados**  
    3.4 **Protótipo**  
    3.5 **Requisitos Funcionais**  
-   3.6 *[Requisitos Não Funcionais**
+   3.6 **Requisitos Não Funcionais**
 
-4. **[Modelo de Projeto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto)
+4. **[Modelo de Projeto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto)**
    4.1 **Diagramas de Sequência**
    4.2 **Diagrama de Classes de Projeto**
    4.3 **Modelo de Componentes**
