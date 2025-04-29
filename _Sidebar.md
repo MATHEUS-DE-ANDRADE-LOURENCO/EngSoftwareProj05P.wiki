@@ -26,3 +26,5 @@
  - [3.5 Requisitos Funcionais.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos) 
  - [3.6 Requisitos Não Funcionais.](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)
 
+**[4. Modelo de Projeto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto)**
+
