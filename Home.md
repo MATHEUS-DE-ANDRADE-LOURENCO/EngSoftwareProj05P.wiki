@@ -15,13 +15,20 @@
    2.1 **Modelo de Negócio Proposto**  
    2.2 **Diagrama de Classes de Domínio**
 
-3. **Casos de Uso e Requisitos**  
-   3.1 **[Diagrama de Casos de Uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.1---Diagrama-de-Casos-de-Uso)**  
-   3.2 **[Especificação do Cenário de Caso de Uso](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.2---Especifica%C3%A7%C3%A3o-do-Cen%C3%A1rio-de-Caso-de-Uso)**  
-   3.3 **[Diagrama de Estados](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.3---Diagrama-de-Estados)**  
-   3.4 **[Protótipo](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.4---Prot%C3%B3tipo)**  
-   3.5 **[Requisitos Funcionais](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.5---Requisitos-Funcionais)**  
-   3.6 **[Requisitos Não Funcionais](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.6---Requisitos-N%C3%A3o-Funcionais)**
+3. **[Casos de Uso e Requisitos](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.-Caso-de-Uso-e-Requisitos)**  
+   3.1 **Diagrama de Casos de Uso**  
+   3.2 **Especificação do Cenário de Caso de Uso**  
+   3.3 **Diagrama de Estados**  
+   3.4 **Protótipo**  
+   3.5 **Requisitos Funcionais**  
+   3.6 *[Requisitos Não Funcionais**
+
+4. **[Modelo de Projeto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto)
+   4.1 **Diagramas de Sequência**
+   4.2 **Diagrama de Classes de Projeto**
+   4.3 **Modelo de Componentes**
+   4.4 **Táticas, Padrões de Projeto e Arquitetura**
+
 
 
 ## **Links importantes para as entregas:**
