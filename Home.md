@@ -24,7 +24,7 @@
    3.6 **[Requisitos Não Funcionais](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/3.6---Requisitos-N%C3%A3o-Funcionais)**
 
 
-**Links importantes para as entregas:**
+## **Links importantes para as entregas:**
 
 - **Drawio: Diagramas 1º Bimestre**
 https://drive.google.com/file/d/10YAK531Zc5PKUnzS5bCNZNbDvR4as42N/view?usp=sharing
