@@ -27,8 +27,8 @@
   4.1 **Diagramas de Sequência**  
   4.2 **Diagrama de Classes de Projeto**  
   4.3 **Modelo de Componentes**  
-  4.4 **Táticas, Padrões de Projeto e Arquitetura**
-
+  4.4 **Táticas, Padrões de Projeto e Arquitetura**  
+  **Caso de testes - Templates**
 
 
 
