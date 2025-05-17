@@ -34,7 +34,7 @@
     - [4.1.3 Cancelar Agendamento](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#413-cancelar-agendamento)
     - [4.1.4 Adquirir Assinatura de Divulgação](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#414-adquirir-assinatura-de-divulga%C3%A7%C3%A3o)
     - [4.1.5 Atualizar Prontuário de Paciente](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#415-atualizar-prontu%C3%A1rio-de-paciente)
-
+ - [Casos de Testes Template](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/Template-de-Casos-de-Testes-a-partir-de-Casos-de-Uso)
  - [4.2 Diagrama de Classes de Projeto](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#42-diagrama-de-classes-de-projeto)
 
 - [4.3 Modelo de Componentes](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#43-modelo-de-componentes)
