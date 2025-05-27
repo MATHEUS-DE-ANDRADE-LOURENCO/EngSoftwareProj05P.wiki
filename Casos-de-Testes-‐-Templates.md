@@ -22,6 +22,14 @@
 | **Módulo** | Módulo de Pagamento / Check-in |
 | **Rastreabilidade** | RF-010: O sistema deve impedir a finalização do check-in caso o pagamento não seja aprovado |
 
+---
+
+|**Identificador de caso de teste:** CHECKIN0001_FLUXO_PRINCIPAL_SEM_AVALIACAO |
+| **Descrição:** Realização do caso de uso completo, com sucesso, sem incluir a etapa de avaliação ao final.  |
+| **Pré condições:** <br>O usuário deve ter uma conta válida e estar autenticado no sistema.<br>O serviço desejado deve estar disponível para agendamento.
+| **Ações do Usuário:** <br> 1. Acessar a plataforma como Tutor<br>2. Selecionar o serviço desejado no catálogo.<br>3. Realizar o agendamento do serviço<br>4. Efetuar o check-in no dia e hora do serviço agendado.<br>5. Aguardar a finalização do atendimento.<br>6. Não realizar a avaliação do serviço.<br>7. Esperar resposta do sistema. | **Pós condições:**<br>O atendimento deve constar como finalizado no histórico do usuário, sem avaliação registrada. |
+|**Critérios de Sucesso:** O sistema deve processar corretamente todas as etapas do fluxo principal até a finalização do serviço, exceto a avaliação. 
+Deve exibir confirmação de atendimento finalizado sem exigir avaliação obrigatória.|
 
 ### Caso de Teste 5 - Teste de Stress
 
