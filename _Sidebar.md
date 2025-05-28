@@ -43,4 +43,8 @@
 
 - [4.4 Táticas, Padrões de Projeto e Arquitetura](https://github.com/MATHEUS-DE-ANDRADE-LOURENCO/EngSoftwareProj05P/wiki/4.-Modelo-de-Projeto#44-t%C3%A1ticas-padr%C3%B5es-de-projeto-e-arquitetura)
 
+- [5. Especificações do Modelo de Projeto]()
+ 
+    - [5.1 Casos de Teste]()
+    - [5.2 Diagrama de Pacotes]()
 
